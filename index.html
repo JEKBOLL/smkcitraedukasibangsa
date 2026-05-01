@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman Kelulusan SMK Citra Edukasi Bangsa</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Cormorant+Garamond:wght@300;400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { font-family: 'Outfit', sans-serif; }
+    .font-display { font-family: 'Playfair Display', serif; }
+    .font-elegant { font-family: 'Cormorant Garamond', serif; }
+    
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-60px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(60px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 20px rgba(220,38,38,0.4), inset 0 0 20px rgba(220,38,38,0.1); }
+      50% { box-shadow: 0 0 60px rgba(220,38,38,0.8), inset 0 0 30px rgba(220,38,38,0.2); }
+    }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+      20%, 40%, 60%, 80% { transform: translateX(5px); }
+    }
+    @keyframes glitch {
+      0% { transform: translate(0); filter: hue-rotate(0deg); }
+      20% { transform: translate(-3px, 3px); filter: hue-rotate(90deg); }
+      40% { transform: translate(3px, -3px); filter: hue-rotate(180deg); }
+      60% { transform: translate(-3px, -3px); filter: hue-rotate(270deg); }
+      80% { transform: translate(3px, 3px); filter: hue-rotate(360deg); }
+      100% { transform: translate(0); filter: hue-rotate(0deg); }
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.1); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.1); }
+      56% { transform: scale(1); }
+    }
+    @keyframes confetti-fall {
+      0% { transform: translateY(-100%) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100%) rotate(720deg); opacity: 0; }
+    }
+    @keyframes text-reveal {
+      from { opacity: 0; filter: blur(10px); }
+      to { opacity: 1; filter: blur(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    @keyframes border-glow {
+      0%, 100% { border-color: rgba(220,38,38,0.5); }
+      50% { border-color: rgba(239,68,68,0.8); }
+    }
+    @keyframes strikethrough-animate {
+      0% { width: 0; }
+      100% { width: 100%; }
+    }
+    @keyframes flip-fail-to-pass {
+      0% { opacity: 1; transform: scaleY(1); }
+      50% { opacity: 0; transform: scaleY(0.1) rotateX(90deg); }
+      100% { opacity: 0; transform: scaleY(0); }
+    }
+    @keyframes flip-reveal-pass {
+      0% { opacity: 0; transform: scaleY(0) rotateX(-90deg); }
+      100% { opacity: 1; transform: scaleY(1) rotateX(0deg); }
+    }
+    @keyframes spin-celebrate {
+      0% { transform: scale(0.5) rotateZ(-180deg); opacity: 0; }
+      100% { transform: scale(1) rotateZ(0deg); opacity: 1; }
+    }
+    .animate-fade-up { animation: fadeInUp 1s ease forwards; }
+    .animate-zoom { animation: zoomIn 1.2s ease forwards; }
+    .animate-slide-left { animation: slideInLeft 0.8s ease forwards; }
+    .animate-slide-right { animation: slideInRight 0.8s ease forwards; }
+    .animate-pulse-glow { animation: pulse-glow 1.5s infinite; }
+    .animate-shake { animation: shake 0.6s ease; }
+    .animate-glitch { animation: glitch 0.3s infinite; }
+    .animate-heartbeat { animation: heartbeat 1s infinite; }
+    .animate-text-reveal { animation: text-reveal 0.8s ease forwards; }
+    .animate-float { animation: float 3s ease-in-out infinite; }
+    .animate-border-glow { animation: border-glow 2s ease-in-out infinite; }
+    .animate-strikethrough { animation: strikethrough-animate 0.8s ease-out forwards; }
+    .animate-flip-fail { animation: flip-fail-to-pass 0.6s ease-in forwards; }
+    .animate-flip-pass { animation: flip-reveal-pass 0.8s ease-out forwards; animation-delay: 0.4s; }
+    .animate-spin-celebrate { animation: spin-celebrate 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+    
+    .confetti-piece {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      animation: confetti-fall 3s ease-out forwards;
+    }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 25%, #dc2626 50%, #ef4444 75%, #450a0a 100%);
+    }
+    .glass {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .countdown-ring {
+      stroke-dasharray: 283;
+      stroke-dashoffset: 0;
+      transition: stroke-dashoffset 1s linear;
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full gradient-bg text-white overflow-auto">
+  <div id="app" class="w-full h-full relative"><!-- PAGE: Login Admin -->
+   <div id="page-login" class="w-full min-h-full flex flex-col items-center justify-center p-4 md:p-8 hidden relative overflow-hidden">
+    <div class="absolute top-10 left-10 w-32 h-32 bg-red-600/10 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute bottom-20 right-10 w-40 h-40 bg-red-500/10 rounded-full blur-3xl animate-float" style="animation-delay:1s;"></div>
+    <div class="relative z-10 w-full max-w-md animate-zoom">
+     <button onclick="showPage('page-landing')" class="mb-8 flex items-center gap-2 text-red-300 hover:text-red-200 transition-colors group"> <i data-lucide="arrow-left" class="w-5 h-5 group-hover:-translate-x-1 transition-transform"></i> <span class="text-sm font-medium">Kembali</span> </button>
+     <div class="glass rounded-3xl p-8 md:p-10 border border-red-700/30 shadow-2xl backdrop-blur-xl">
+      <div class="text-center mb-8">
+       <div class="flex justify-center mb-6">
+        <div class="relative">
+         <div class="absolute inset-0 bg-gradient-to-br from-red-500/30 to-red-700/30 rounded-full blur-2xl animate-pulse"></div>
+         <div class="relative w-16 h-16 rounded-full bg-gradient-to-br from-red-400 via-red-500 to-red-700 flex items-center justify-center shadow-2xl animate-pulse-glow border-2 border-red-300/50">
+          <i data-lucide="lock" class="w-8 h-8 text-white drop-shadow-lg"></i>
+         </div>
+        </div>
+       </div>
+       <h2 class="font-display text-2xl md:text-3xl font-bold mb-2">Login Admin</h2>
+       <p class="text-red-300/80 text-sm font-light">Akses Dashboard Pengumuman</p>
+       <div class="h-0.5 w-12 bg-red-500/50 mx-auto mt-4"></div>
+      </div>
+      <form id="login-form" onsubmit="handleLogin(event)" class="space-y-6">
+       <div class="group">
+        <label for="login-username" class="block text-sm font-semibold text-red-200 mb-3 flex items-center gap-2"> <i data-lucide="user" class="w-4 h-4 text-red-400"></i> Username </label> <input type="text" id="login-username" required placeholder="Masukkan username" class="w-full px-4 py-3 rounded-lg bg-black/40 border border-red-700/50 text-white placeholder-red-400/40 focus:outline-none focus:border-red-400 focus:ring-1 focus:ring-red-400 focus:bg-black/50 transition-all duration-200 text-sm">
+       </div>
+       <div class="group">
+        <label for="login-password" class="block text-sm font-semibold text-red-200 mb-3 flex items-center gap-2"> <i data-lucide="key" class="w-4 h-4 text-red-400"></i> Password </label> <input type="password" id="login-password" required placeholder="Masukkan password" class="w-full px-4 py-3 rounded-lg bg-black/40 border border-red-700/50 text-white placeholder-red-400/40 focus:outline-none focus:border-red-400 focus:ring-1 focus:ring-red-400 focus:bg-black/50 transition-all duration-200 text-sm">
+       </div><button type="submit" class="w-full py-4 bg-gradient-to-r from-red-600 to-red-500 rounded-lg font-bold text-base text-white shadow-lg shadow-red-600/50 hover:shadow-red-500/70 hover:scale-[1.02] transition-all duration-300 mt-8 flex items-center justify-center gap-2 group"> <span>MASUK</span> <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i> </button>
+      </form>
+      <div id="login-error" class="hidden mt-4 p-3 rounded-lg bg-red-900/50 border border-red-700 text-red-200 text-sm text-center animate-shake"></div>
+     </div>
+    </div>
+   </div><!-- PAGE: Landing -->
+   <div id="page-landing" class="w-full min-h-full flex flex-col items-center justify-center p-4 md:p-8 text-center relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div class="absolute top-10 left-10 w-32 h-32 bg-red-600/10 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute bottom-20 right-10 w-40 h-40 bg-red-500/10 rounded-full blur-3xl animate-float" style="animation-delay:1s;"></div>
+    <div class="absolute top-1/2 -left-20 w-48 h-48 bg-red-700/5 rounded-full blur-3xl"></div>
+    <div class="relative z-10 w-full max-w-4xl">
+     <!-- Header Section with decorative lines -->
+     <div class="mb-10 animate-slide-left">
+      <div class="flex items-center justify-center gap-3 mb-6">
+       <div class="h-0.5 w-12 bg-gradient-to-r from-transparent to-red-500/70"></div><span class="text-red-400 text-xs font-semibold tracking-widest uppercase">Pengumuman Kelulusan</span>
+       <div class="h-0.5 w-12 bg-gradient-to-l from-transparent to-red-500/70"></div>
+      </div><!-- Logo/Icon Badge -->
+      <div class="flex justify-center mb-10">
+       <div class="relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-red-500/30 to-red-700/30 rounded-full blur-2xl animate-pulse"></div>
+        <div class="relative w-24 h-24 rounded-full bg-gradient-to-br from-red-400 via-red-500 to-red-700 flex items-center justify-center shadow-2xl animate-pulse-glow border-2 border-red-300/50">
+         <i data-lucide="graduation-cap" class="w-12 h-12 text-white drop-shadow-lg"></i>
+        </div>
+       </div>
+      </div>
+     </div><!-- Main Title Section -->
+     <div class="mb-12 animate-zoom" style="animation-delay:0.2s;">
+      <h1 id="landing-title" class="font-display text-2xl md:text-4xl lg:text-5xl font-black mb-4 leading-tight text-white drop-shadow-xl">PENGUMUMAN KELULUSAN</h1>
+      <p class="text-base md:text-lg text-transparent bg-clip-text bg-gradient-to-r from-red-300 via-red-200 to-red-300 font-semibold mb-2">SMK CITRA EDUKASI BANGSA</p>
+      <p class="font-elegant text-lg md:text-2xl text-red-300/90 font-light tracking-wide mb-8">Tahun Ajaran 2025/2026</p><!-- Decorative separator -->
+      <div class="flex gap-1 justify-center items-center mb-10">
+       <div class="h-0.5 w-8 bg-gradient-to-r from-red-400 to-transparent rounded-full"></div>
+       <div class="w-2 h-2 rounded-full bg-red-500"></div>
+       <div class="h-0.5 w-8 bg-gradient-to-l from-red-400 to-transparent rounded-full"></div>
+      </div>
+     </div><!-- Countdown Section - FIRST POSITION -->
+     <div class="glass rounded-3xl p-8 md:p-10 max-w-2xl mx-auto mb-12 border border-red-700/30 shadow-2xl backdrop-blur-xl animate-fade-up" style="animation-delay:0.4s;opacity:0;animation-fill-mode:forwards;">
+      <h3 class="text-center text-lg md:text-xl font-semibold text-red-200 mb-6 flex items-center justify-center gap-2"><i data-lucide="clock" class="w-5 h-5 text-red-400"></i> Pengumuman Dibuka Dalam</h3>
+      <div class="grid grid-cols-4 gap-3 md:gap-4">
+       <div class="text-center">
+        <div class="bg-gradient-to-br from-red-500/20 to-red-600/10 rounded-xl p-4 md:p-5 border border-red-700/40 mb-3"><span id="countdown-days" class="text-3xl md:text-4xl font-bold text-red-300 drop-shadow-lg">00</span>
+        </div>
+        <p class="text-xs md:text-sm text-red-400/70 font-light uppercase tracking-wider">Hari</p>
+       </div>
+       <div class="text-center">
+        <div class="bg-gradient-to-br from-red-500/20 to-red-600/10 rounded-xl p-4 md:p-5 border border-red-700/40 mb-3"><span id="countdown-hours" class="text-3xl md:text-4xl font-bold text-red-300 drop-shadow-lg">00</span>
+        </div>
+        <p class="text-xs md:text-sm text-red-400/70 font-light uppercase tracking-wider">Jam</p>
+       </div>
+       <div class="text-center">
+        <div class="bg-gradient-to-br from-red-500/20 to-red-600/10 rounded-xl p-4 md:p-5 border border-red-700/40 mb-3"><span id="countdown-minutes" class="text-3xl md:text-4xl font-bold text-red-300 drop-shadow-lg">00</span>
+        </div>
+        <p class="text-xs md:text-sm text-red-400/70 font-light uppercase tracking-wider">Menit</p>
+       </div>
+       <div class="text-center">
+        <div class="bg-gradient-to-br from-red-500/20 to-red-600/10 rounded-xl p-4 md:p-5 border border-red-700/40 mb-3"><span id="countdown-seconds" class="text-3xl md:text-4xl font-bold text-red-300 drop-shadow-lg animate-pulse">00</span>
+        </div>
+        <p class="text-xs md:text-sm text-red-400/70 font-light uppercase tracking-wider">Detik</p>
+       </div>
+      </div>
+      <p id="countdown-display-text" class="text-center text-red-300/70 text-xs md:text-sm mt-6 font-light">📅 Senin, 4 Mei 2026</p>
+     </div><!-- Greeting Card with elegant design - SECOND POSITION -->
+     <div class="glass rounded-3xl p-8 md:p-12 max-w-2xl mx-auto mb-12 animate-fade-up border border-red-700/30 shadow-2xl backdrop-blur-xl" style="animation-delay:0.5s;opacity:0;animation-fill-mode:forwards;">
+      <div class="text-left space-y-4">
+       <!-- Opening greeting -->
+       <div class="flex items-start gap-4 mb-6">
+        <div class="flex-shrink-0">
+         <div class="flex items-center justify-center h-8 w-1 bg-gradient-to-b from-red-400 to-red-600/50"></div>
+        </div>
+        <p class="font-elegant text-lg md:text-xl text-red-200 font-light tracking-wide">Assalamu'alaikum Warahmatullahi Wabarakatuh</p>
+       </div><!-- Main message -->
+       <p class="text-red-100/90 text-sm md:text-base leading-relaxed font-light ml-5">Selamat kepada seluruh siswa yang telah menyelesaikan proses pembelajaran. Semoga hasil yang diperoleh menjadi langkah awal menuju masa depan yang gemilang. Tetap semangat, terus berjuang, dan jadilah generasi yang membanggakan.</p><!-- Signature section -->
+       <div class="border-t border-red-800/40 pt-6 mt-8 ml-5 flex items-center gap-4">
+        <div class="flex-shrink-0">
+         <div class="w-12 h-12 rounded-full bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center shadow-lg">
+          <i data-lucide="star" class="w-6 h-6 text-white"></i>
+         </div>
+        </div>
+        <div class="text-left">
+         <p class="font-semibold text-white text-sm md:text-base">Suci Ramadhanita, S.M</p>
+         <p class="text-red-400/80 text-xs md:text-sm">Kepala SMK Citra Edukasi Bangsa</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Guidelines Section -->
+     <div class="glass rounded-3xl p-8 md:p-10 max-w-2xl mx-auto mb-12 border border-red-700/30 shadow-2xl backdrop-blur-xl animate-fade-up" style="animation-delay:0.7s;opacity:0;animation-fill-mode:forwards;">
+      <div class="text-left space-y-6">
+       <!-- Ketentuan Siswa -->
+       <div>
+        <h3 class="font-semibold text-lg md:text-xl text-red-200 mb-3 flex items-center gap-2"><i data-lucide="alert-circle" class="w-5 h-5 text-red-400"></i> Ketentuan bagi Siswa</h3>
+        <p class="text-red-100/80 text-xs md:text-sm font-light mb-4">Dalam rangka menjaga ketertiban dan kenyamanan bersama, seluruh siswa diharapkan untuk tidak melakukan hal-hal sebagai berikut:</p>
+        <ul class="space-y-2 ml-4">
+         <li class="text-red-100/70 text-xs md:text-sm flex items-start gap-2"><span class="text-red-400 mt-1">•</span> <span>Melaksanakan konvoi kendaraan di jalan raya</span></li>
+         <li class="text-red-100/70 text-xs md:text-sm flex items-start gap-2"><span class="text-red-400 mt-1">•</span> <span>Melakukan corat-coret pada seragam/pakaian maupun fasilitas umum</span></li>
+         <li class="text-red-100/70 text-xs md:text-sm flex items-start gap-2"><span class="text-red-400 mt-1">•</span> <span>Melakukan aktivitas lain yang bertentangan dengan ketertiban umum, peraturan, serta norma yang berlaku</span></li>
+        </ul>
+       </div><!-- Imbauan Orang Tua -->
+       <div class="border-t border-red-800/40 pt-6">
+        <h3 class="font-semibold text-lg md:text-xl text-red-200 mb-3 flex items-center gap-2"><i data-lucide="users" class="w-5 h-5 text-red-400"></i> Imbauan kepada Orang Tua/Wali Siswa</h3>
+        <p class="text-red-100/80 text-xs md:text-sm font-light">Kami mengharapkan peran aktif Orang Tua/Wali untuk turut memantau dan mengarahkan aktivitas putra-putrinya, sebagai bentuk dukungan dalam menjaga ketertiban selama proses pengumuman kelulusan berlangsung.</p>
+       </div>
+      </div>
+     </div><!-- CTA Buttons Section -->
+     <div class="flex flex-col md:flex-row gap-4 items-center justify-center animate-fade-up" style="animation-delay:0.8s;opacity:0;animation-fill-mode:forwards;">
+      <button onclick="showPage('page-check')" class="group px-8 md:px-12 py-4 bg-gradient-to-r from-red-600 via-red-500 to-red-600 rounded-full font-bold text-base md:text-lg text-white shadow-xl shadow-red-600/50 hover:shadow-red-500/80 hover:scale-105 transition-all duration-300 animate-pulse-glow relative overflow-hidden whitespace-nowrap"> <span class="relative z-10 flex items-center gap-2 justify-center"> <i data-lucide="search" class="w-5 h-5"></i> CEK KELULUSAN </span> </button> <button onclick="showPage('page-login')" class="px-8 md:px-10 py-4 border-2 border-red-500/50 text-red-300 rounded-full font-semibold hover:bg-red-900/20 hover:border-red-400 transition-all duration-300 flex items-center gap-2 whitespace-nowrap"> <i data-lucide="lock" class="w-4 h-4"></i> <span>Admin</span> </button>
+     </div>
+    </div>
+   </div><!-- PAGE: Check -->
+   <div id="page-check" class="w-full min-h-full flex flex-col items-center justify-center p-4 md:p-8 hidden relative overflow-hidden">
+    <div class="absolute top-20 right-20 w-40 h-40 bg-red-500/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-32 left-10 w-32 h-32 bg-red-600/10 rounded-full blur-3xl animate-float" style="animation-delay:0.5s;"></div>
+    <div class="relative z-10 w-full max-w-md animate-zoom">
+     <button onclick="showPage('page-landing')" class="mb-8 flex items-center gap-2 text-red-300 hover:text-red-200 transition-colors group"> <i data-lucide="arrow-left" class="w-5 h-5 group-hover:-translate-x-1 transition-transform"></i> <span class="text-sm font-medium">Kembali</span> </button>
+     <div class="glass rounded-3xl p-8 md:p-10 border border-red-700/30 shadow-2xl backdrop-blur-xl">
+      <div class="text-center mb-8">
+       <h2 class="font-display text-2xl md:text-3xl font-bold mb-2">Cek Kelulusan</h2>
+       <p class="text-red-300/80 text-sm font-light">Masukkan data diri Anda</p>
+       <div class="h-0.5 w-12 bg-red-500/50 mx-auto mt-4"></div>
+      </div>
+      <form id="check-form" onsubmit="handleCheck(event)" class="space-y-6">
+       <div class="group">
+        <label for="input-name" class="block text-sm font-semibold text-red-200 mb-3 flex items-center gap-2"> <i data-lucide="user" class="w-4 h-4 text-red-400"></i> Nama Siswa </label> <input type="text" id="input-name" required placeholder="Masukkan nama lengkap" class="w-full px-4 py-3 rounded-lg bg-black/40 border border-red-700/50 text-white placeholder-red-400/40 focus:outline-none focus:border-red-400 focus:ring-1 focus:ring-red-400 focus:bg-black/50 transition-all duration-200 text-sm">
+       </div>
+       <div class="group">
+        <label for="input-dob" class="block text-sm font-semibold text-red-200 mb-3 flex items-center gap-2"> <i data-lucide="calendar" class="w-4 h-4 text-red-400"></i> Tanggal Lahir </label> <input type="date" id="input-dob" required class="w-full px-4 py-3 rounded-lg bg-black/40 border border-red-700/50 text-white focus:outline-none focus:border-red-400 focus:ring-1 focus:ring-red-400 focus:bg-black/50 transition-all duration-200 text-sm">
+       </div><button type="submit" class="w-full py-4 bg-gradient-to-r from-red-600 to-red-500 rounded-lg font-bold text-base text-white shadow-lg shadow-red-600/50 hover:shadow-red-500/70 hover:scale-[1.02] transition-all duration-300 mt-8 flex items-center justify-center gap-2 group"> <span>CEK SEKARANG</span> <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i> </button>
+      </form>
+      <div id="check-error" class="hidden mt-4 p-3 rounded-lg bg-red-900/50 border border-red-700 text-red-200 text-sm text-center animate-shake"></div>
+     </div>
+    </div>
+   </div><!-- PAGE: Dramatic -->
+   <div id="page-dramatic" class="w-full min-h-full flex flex-col items-center justify-center p-4 md:p-8 hidden relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/0 via-black/0 to-red-900/10"></div>
+    <div class="relative z-10 text-center max-w-xl">
+     <div id="dramatic-text" class="font-display text-2xl md:text-3xl lg:text-4xl font-bold mb-12 min-h-[100px] text-white drop-shadow-lg"></div>
+     <div id="countdown-container" class="hidden">
+      <!-- Circular countdown -->
+      <div class="flex justify-center mb-12">
+       <div class="relative w-48 h-48 md:w-56 md:h-56">
+        <svg class="w-full h-full transform -rotate-90 drop-shadow-lg" viewbox="0 0 100 100">
+         <circle cx="50" cy="50" r="45" stroke="rgba(220,38,38,0.2)" stroke-width="3" fill="none" /> <circle id="countdown-ring" cx="50" cy="50" r="45" stroke="url(#gradient-ring)" stroke-width="3" fill="none" class="countdown-ring" /> <defs>
+          <lineargradient id="gradient-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+           <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+           <stop offset="100%" style="stop-color:#ef4444;stop-opacity:1" />
+          </lineargradient>
+         </defs>
+        </svg>
+        <div class="absolute inset-0 flex items-center justify-center">
+         <div class="text-center">
+          <span id="countdown-number" class="text-5xl md:text-6xl font-bold text-red-400 animate-heartbeat drop-shadow-lg">60</span>
+          <p class="text-red-400/60 text-xs mt-2 font-light uppercase tracking-widest">Detik</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <p class="text-red-300 text-sm font-light tracking-wide animate-pulse">Tunggu sebentar sesuai irama detak jantung Anda...</p>
+     </div>
+    </div>
+   </div><!-- PAGE: Result -->
+   <div id="page-result" class="w-full min-h-full flex flex-col items-center justify-center p-4 md:p-8 hidden relative overflow-hidden">
+    <div class="absolute top-20 left-10 w-48 h-48 bg-red-500/10 rounded-full blur-3xl animate-float"></div>
+    <div class="absolute bottom-20 right-10 w-40 h-40 bg-red-600/10 rounded-full blur-3xl animate-float" style="animation-delay:1s;"></div>
+    <div id="result-content" class="relative z-10 text-center max-w-lg glass rounded-3xl p-10 md:p-12 border border-red-700/30 shadow-2xl backdrop-blur-xl"></div><button onclick="showPage('page-landing')" class="relative z-10 mt-8 px-8 py-3 rounded-lg border-2 border-red-600/50 text-red-300 hover:bg-red-900/20 hover:border-red-400 transition-all flex items-center gap-2 font-medium group"> <i data-lucide="home" class="w-4 h-4"></i> <span>Kembali ke Beranda</span> </button>
+   </div><!-- PAGE: Admin Dashboard -->
+   <div id="page-admin" class="w-full min-h-full p-4 md:p-8 hidden">
+    <div class="max-w-4xl mx-auto">
+     <div class="flex items-center justify-between mb-8">
+      <div>
+       <h2 class="font-display text-2xl md:text-3xl font-bold">Dashboard Admin</h2>
+       <p class="text-red-300 text-sm">Kelola data kelulusan siswa</p>
+      </div><button onclick="showPage('page-landing')" class="px-4 py-2 rounded-lg bg-red-900/50 border border-red-700 text-red-200 hover:bg-red-800 transition-all text-sm"> <i data-lucide="log-out" class="w-4 h-4 inline mr-1"></i> Logout </button>
+     </div><!-- Notification -->
+     <div id="admin-notif" class="hidden mb-4 p-3 rounded-lg bg-green-900/50 border border-green-700 text-green-200 text-sm"></div><!-- Add Student -->
+     <div class="glass rounded-xl p-6 mb-6">
+      <h3 class="font-semibold text-lg mb-4 flex items-center gap-2"><i data-lucide="user-plus" class="w-5 h-5 text-red-400"></i> Tambah Data Siswa</h3>
+      <form id="add-student-form" onsubmit="addStudent(event)" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+       <div><label for="admin-name" class="block text-xs text-red-300 mb-1">Nama Siswa</label> <input type="text" id="admin-name" required placeholder="Nama lengkap" class="w-full px-3 py-2 rounded-lg bg-black/30 border border-red-800/50 text-white text-sm placeholder-red-400/50 focus:outline-none focus:border-red-400">
+       </div>
+       <div><label for="admin-dob" class="block text-xs text-red-300 mb-1">Tanggal Lahir</label> <input type="date" id="admin-dob" required class="w-full px-3 py-2 rounded-lg bg-black/30 border border-red-800/50 text-white text-sm focus:outline-none focus:border-red-400">
+       </div>
+       <div><label for="admin-status" class="block text-xs text-red-300 mb-1">Status</label>
+        <div class="flex gap-2"><select id="admin-status" class="flex-1 px-3 py-2 rounded-lg bg-black/30 border border-red-800/50 text-white text-sm focus:outline-none focus:border-red-400"> <option value="LULUS">LULUS</option> <option value="TIDAK LULUS">TIDAK LULUS</option> </select> <button type="submit" id="btn-add-student" class="px-4 py-2 bg-red-600 rounded-lg text-sm font-medium hover:bg-red-500 transition-colors">Tambah</button>
+        </div>
+       </div>
+      </form>
+     </div><!-- Toggle -->
+     <div class="glass rounded-xl p-6 mb-6">
+      <h3 class="font-semibold text-lg mb-4 flex items-center gap-2"><i data-lucide="settings" class="w-5 h-5 text-red-400"></i> Kontrol Akses Pengumuman</h3>
+      <div class="flex items-center gap-4"><span class="text-sm">Status Pengumuman:</span> <button id="toggle-active" onclick="toggleForceActive()" class="relative w-16 h-8 rounded-full border-2 transition-all" style="background-color: #7f1d1d; border-color: #991b1b;">
+        <div id="toggle-dot" class="absolute top-1 left-1 w-6 h-6 rounded-full bg-red-400 transition-all duration-300"></div></button> <span id="toggle-label" class="text-sm font-semibold text-red-400 w-16">BELUM AKTIF</span>
+      </div>
+      <p class="text-xs text-red-400/60 mt-3">🔓 <strong>AKTIF:</strong> Pengunjung bisa melihat hasil kelulusan sekarang • 🔒 <strong>BELUM AKTIF:</strong> Hasil belum bisa diakses</p>
+     </div><!-- Student List -->
+     <div class="glass rounded-xl p-6">
+      <h3 class="font-semibold text-lg mb-4 flex items-center gap-2"><i data-lucide="list" class="w-5 h-5 text-red-400"></i> Data Siswa (Total: <span id="student-count">0</span>)</h3>
+      <div id="student-list" class="space-y-2 max-h-96 overflow-auto">
+       <p class="text-red-400 text-sm text-center py-4">Belum ada data siswa</p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // State
+    let allData = [];
+    let currentConfig = {};
+    const defaultConfig = {
+      main_title: 'PENGUMUMAN KELULUSAN',
+      school_name: 'SMK Citra Edukasi Bangsa',
+      background_color: '#450a0a',
+      surface_color: '#7f1d1d',
+      text_color: '#ffffff',
+      accent_color: '#ef4444',
+      secondary_color: '#fca5a5',
+      font_family: 'Outfit',
+      font_size: 16
+    };
+
+    // Countdown Timer
+    function updateCountdown() {
+      const targetDate = new Date('2026-05-04T00:00:00').getTime();
+      
+      function update() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        if (distance <= 0) {
+          document.getElementById('countdown-days').textContent = '00';
+          document.getElementById('countdown-hours').textContent = '00';
+          document.getElementById('countdown-minutes').textContent = '00';
+          document.getElementById('countdown-seconds').textContent = '00';
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById('countdown-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('countdown-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('countdown-minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('countdown-seconds').textContent = String(seconds).padStart(2, '0');
+      }
+
+      update();
+      setInterval(update, 1000);
+    }
+
+    // Start countdown on load
+    document.addEventListener('DOMContentLoaded', updateCountdown);
+
+    // Audio context for heartbeat
+    let audioCtx = null;
+    function playHeartbeat() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.frequency.value = 60;
+      osc.type = 'sine';
+      gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.3);
+    }
+
+    // Admin credentials
+    const ADMIN_CREDENTIALS = {
+      username: 'smkceb',
+      password: 'lulus2026'
+    };
+
+    // Pages
+    function showPage(id) {
+      document.querySelectorAll('#app > div').forEach(p => p.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    // Login handler
+    function handleLogin(e) {
+      e.preventDefault();
+      const username = document.getElementById('login-username').value.trim();
+      const password = document.getElementById('login-password').value;
+      const errEl = document.getElementById('login-error');
+
+      if (username === ADMIN_CREDENTIALS.username && password === ADMIN_CREDENTIALS.password) {
+        errEl.classList.add('hidden');
+        showPage('page-admin');
+        document.getElementById('login-form').reset();
+      } else {
+        errEl.textContent = 'Username atau password salah. Silakan coba lagi.';
+        errEl.classList.remove('hidden');
+        errEl.parentElement.classList.add('animate-shake');
+        setTimeout(() => errEl.parentElement.classList.remove('animate-shake'), 600);
+      }
+    }
+
+    function handleLogout() {
+      showPage('page-landing');
+    }
+
+    // Get students
+    function getStudents() {
+      return allData.filter(d => d.type === 'student');
+    }
+
+    // Get settings
+    function getSettings() {
+      const settingsRecord = allData.find(d => d.type === 'settings');
+      return {
+        forceActive: settingsRecord?.force_active === true
+      };
+    }
+
+    // Check form
+    function handleCheck(e) {
+      e.preventDefault();
+      const name = document.getElementById('input-name').value.trim();
+      const dob = document.getElementById('input-dob').value;
+      const errEl = document.getElementById('check-error');
+
+      // Admin mode
+      if (name.toLowerCase() === 'admin') {
+        showPage('page-admin');
+        return;
+      }
+
+      // Time validation
+      const settings = getSettings();
+      if (!settings.forceActive) {
+        const targetDate = new Date('2026-05-04T10:00:00');
+        if (new Date() < targetDate) {
+          errEl.textContent = '🔒 Pengumuman kelulusan belum dibuka oleh admin. Akses ditolak.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+      }
+
+      // Find student
+      const student = getStudents().find(s => s.name.toLowerCase() === name.toLowerCase() && s.birth_date === dob);
+      if (!student) {
+        errEl.textContent = 'Data tidak ditemukan. Pastikan nama dan tanggal lahir sudah benar.';
+        errEl.classList.remove('hidden');
+        errEl.parentElement.classList.add('animate-shake');
+        setTimeout(() => errEl.parentElement.classList.remove('animate-shake'), 600);
+        return;
+      }
+
+      errEl.classList.add('hidden');
+      startDramatic(student);
+    }
+
+    // Dramatic sequence
+    function startDramatic(student) {
+      showPage('page-dramatic');
+      const texts = [
+        "Apakah kamu siap melihat hasilnya?",
+        "Ini adalah momen yang menentukan…",
+        "Tarik napas sejenak…",
+        "Berdoa terlebih dahulu 🙏",
+        "Semoga usaha tidak mengkhianati hasil…"
+      ];
+      const textEl = document.getElementById('dramatic-text');
+      const countdownContainer = document.getElementById('countdown-container');
+      let i = 0;
+
+      function showNext() {
+        if (i < texts.length) {
+          textEl.style.opacity = '0';
+          textEl.style.filter = 'blur(10px)';
+          setTimeout(() => {
+            textEl.textContent = texts[i];
+            textEl.style.transition = 'all 0.8s ease';
+            textEl.style.opacity = '1';
+            textEl.style.filter = 'blur(0)';
+            i++;
+            setTimeout(showNext, 2500);
+          }, 300);
+        } else {
+          startCountdown(student);
+        }
+      }
+      showNext();
+    }
+
+    function startCountdown(student) {
+      const container = document.getElementById('countdown-container');
+      const ring = document.getElementById('countdown-ring');
+      const numEl = document.getElementById('countdown-number');
+      container.classList.remove('hidden');
+      
+      let seconds = 10;
+      const total = seconds;
+      const circumference = 283;
+      
+      const interval = setInterval(() => {
+        seconds--;
+        numEl.textContent = seconds;
+        ring.style.strokeDashoffset = circumference * (1 - seconds / total);
+        playHeartbeat();
+        
+        if (seconds <= 0) {
+          clearInterval(interval);
+          showResult(student);
+        }
+      }, 1000);
+    }
+
+    function showResult(student) {
+      showPage('page-result');
+      const content = document.getElementById('result-content');
+      
+      if (student.status === 'LULUS') {
+        // Animasi berubah dari TIDAK LULUS ke LULUS
+        content.innerHTML = `
+          <div class="text-center space-y-0">
+            <!-- Header -->
+            <div class="animate-fade-up mb-6" style="animation-delay: 0s;">
+              <p class="font-elegant text-sm md:text-base text-green-300/70 font-light tracking-widest uppercase">Selamat Kepada</p>
+            </div>
+            
+            <!-- Name -->
+            <div class="animate-zoom mb-8 pb-6 border-b border-green-900/30" style="animation-delay: 0.2s;">
+              <h1 class="font-display text-3xl md:text-5xl font-black text-white drop-shadow-lg leading-tight">
+                ${student.name}
+              </h1>
+            </div>
+
+            <!-- Status Section -->
+            <div class="space-y-0 py-8">
+              <p class="font-elegant text-sm md:text-base text-green-300/70 font-light tracking-widest uppercase mb-8">Telah Dinyatakan</p>
+
+              <!-- Strikethrough TIDAK LULUS -->
+              <div class="relative h-12 flex items-center justify-center mb-6">
+                <div class="animate-flip-fail relative">
+                  <div class="text-2xl md:text-3xl font-bold text-red-600/40 drop-shadow-lg">
+                    TIDAK LULUS
+                  </div>
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="h-1 bg-red-600/40 animate-strikethrough" style="width: 0; animation-delay: 0.3s;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LULUS dengan animasi celebrate -->
+              <div class="animate-flip-pass relative">
+                <div class="text-6xl md:text-7xl font-black text-green-500 drop-shadow-2xl animate-spin-celebrate" style="animation-delay: 0s; text-shadow: 0 0 30px rgba(34, 197, 94, 0.6);">
+                  LULUS
+                </div>
+              </div>
+            </div>
+
+            <!-- Message Box -->
+            <div class="animate-fade-up bg-green-900/20 border border-green-800/40 rounded-xl p-6 md:p-7 mt-8 space-y-3" style="animation-delay: 1.2s; opacity: 0; animation-fill-mode: forwards;">
+              <p class="text-green-200 text-sm md:text-base font-light leading-relaxed">
+                Selamat atas pencapaian ini.
+              </p>
+              <p class="text-green-300/80 text-xs md:text-sm font-light leading-relaxed">
+                Semoga ilmu yang telah diperoleh menjadi bekal untuk meraih masa depan yang gemilang, penuh kesuksesan, dan kebanggaan.
+              </p>
+              <p class="text-green-300/80 text-xs md:text-sm font-light leading-relaxed">
+                Teruslah melangkah maju dan jadilah generasi yang membanggakan.
+              </p>
+            </div>
+          </div>
+        `;
+        launchConfetti();
+      } else {
+        // TIDAK LULUS langsung tanpa efek
+        content.innerHTML = `
+          <div class="text-center space-y-0">
+            <!-- Header -->
+            <div class="animate-fade-up mb-6" style="animation-delay: 0s;">
+              <p class="font-elegant text-sm md:text-base text-red-300/70 font-light tracking-widest uppercase">Selamat Kepada</p>
+            </div>
+            
+            <!-- Name -->
+            <div class="animate-zoom mb-8 pb-6 border-b border-red-900/30" style="animation-delay: 0.2s;">
+              <h1 class="font-display text-3xl md:text-5xl font-black text-white drop-shadow-lg leading-tight">
+                ${student.name}
+              </h1>
+            </div>
+
+            <!-- Status Section -->
+            <div class="space-y-0 py-8">
+              <p class="font-elegant text-sm md:text-base text-red-300/70 font-light tracking-widest uppercase mb-8">Telah Dinyatakan</p>
+
+              <div class="animate-zoom relative" style="animation-delay: 0.4s;">
+                <div class="text-5xl md:text-7xl font-black text-red-500 drop-shadow-2xl" style="text-shadow: 0 0 30px rgba(239, 68, 68, 0.5);">
+                  TIDAK LULUS
+                </div>
+              </div>
+            </div>
+
+            <!-- Message Box -->
+            <div class="animate-fade-up bg-red-900/20 border border-red-800/40 rounded-xl p-6 md:p-7 mt-8 space-y-3" style="animation-delay: 0.6s; opacity: 0; animation-fill-mode: forwards;">
+              <p class="text-red-200 text-sm md:text-base font-light leading-relaxed">
+                Tetap semangat.
+              </p>
+              <p class="text-red-300/80 text-xs md:text-sm font-light leading-relaxed">
+                Hasil ini bukan akhir dari perjalanan, melainkan langkah untuk menjadi lebih baik ke depan.
+              </p>
+              <p class="text-red-300/80 text-xs md:text-sm font-light leading-relaxed">
+                Terus berusaha, jangan menyerah, dan jadikan ini sebagai motivasi untuk meraih kesuksesan di masa depan.
+              </p>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function launchConfetti() {
+      const colors = ['#ef4444', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#ec4899'];
+      for (let i = 0; i < 60; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.left = Math.random() * 100 + '%';
+        piece.style.top = '-10px';
+        piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+        piece.style.animationDelay = Math.random() * 2 + 's';
+        piece.style.animationDuration = (2 + Math.random() * 2) + 's';
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 5000);
+      }
+    }
+
+    // Admin functions
+    async function addStudent(e) {
+      e.preventDefault();
+      const btn = document.getElementById('btn-add-student');
+      btn.disabled = true;
+      btn.textContent = '...';
+
+      if (allData.length >= 999) {
+        showAdminNotif('Batas maksimum 999 data tercapai!', true);
+        btn.disabled = false;
+        btn.textContent = 'Tambah';
+        return;
+      }
+
+      const result = await window.dataSdk.create({
+        id: Date.now().toString(),
+        type: 'student',
+        name: document.getElementById('admin-name').value.trim(),
+        birth_date: document.getElementById('admin-dob').value,
+        status: document.getElementById('admin-status').value,
+        force_active: false
+      });
+
+      btn.disabled = false;
+      btn.textContent = 'Tambah';
+
+      if (result.isOk) {
+        document.getElementById('add-student-form').reset();
+        showAdminNotif('✓ Data siswa berhasil ditambahkan!');
+      } else {
+        showAdminNotif('✗ Gagal menambahkan data.', true);
+      }
+    }
+
+    async function toggleForceActive() {
+      const existing = allData.find(d => d.type === 'settings');
+      const newVal = !(existing?.force_active === true);
+
+      let result;
+      if (existing) {
+        result = await window.dataSdk.update({ ...existing, force_active: newVal });
+      } else {
+        result = await window.dataSdk.create({ 
+          id: 'settings_' + Date.now().toString(),
+          type: 'settings', 
+          name: '', 
+          birth_date: '', 
+          status: '', 
+          force_active: newVal 
+        });
+      }
+      if (!result.isOk) showAdminNotif('Gagal mengubah status.', true);
+    }
+
+    function showAdminNotif(msg, isError = false) {
+      const el = document.getElementById('admin-notif');
+      el.textContent = msg;
+      el.className = `mb-4 p-3 rounded-lg text-sm ${isError ? 'bg-red-900/50 border border-red-700 text-red-200' : 'bg-green-900/50 border border-green-700 text-green-200'}`;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    function renderAdmin() {
+      const settings = getSettings();
+      const students = getStudents();
+
+      // Student count
+      document.getElementById('student-count').textContent = students.length;
+
+      // Toggle
+      const dot = document.getElementById('toggle-dot');
+      const label = document.getElementById('toggle-label');
+      const btn = document.getElementById('toggle-active');
+      if (settings.forceActive) {
+        dot.style.left = 'calc(100% - 1.75rem)';
+        dot.style.backgroundColor = '#22c55e';
+        label.textContent = 'AKTIF ✓';
+        label.className = 'text-sm font-semibold text-green-400 w-16';
+        btn.style.backgroundColor = '#15803d';
+        btn.style.borderColor = '#22c55e';
+      } else {
+        dot.style.left = '0.25rem';
+        dot.style.backgroundColor = '#f87171';
+        label.textContent = 'BELUM AKTIF';
+        label.className = 'text-sm font-semibold text-red-400 w-16';
+        btn.style.backgroundColor = '#7f1d1d';
+        btn.style.borderColor = '#991b1b';
+      }
+
+      // Student list
+      const listEl = document.getElementById('student-list');
+      if (students.length === 0) {
+        listEl.innerHTML = '<p class="text-red-400 text-sm text-center py-4">Belum ada data siswa</p>';
+      } else {
+        listEl.innerHTML = students.map(s => `
+          <div class="flex items-center justify-between p-3 rounded-lg bg-black/20 border border-red-900/30">
+            <div>
+              <span class="font-medium text-sm">${s.name}</span>
+              <span class="text-red-400 text-xs ml-2">(${s.birth_date})</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs px-2 py-1 rounded ${s.status === 'LULUS' ? 'bg-green-900/50 text-green-300' : 'bg-red-900/50 text-red-300'}">${s.status}</span>
+              <button onclick="deleteStudent('${s.__backendId}')" class="text-red-500 hover:text-white transition-colors"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+        `).join('');
+        lucide.createIcons();
+      }
+    }
+
+    async function deleteStudent(id) {
+      const record = allData.find(d => d.__backendId === id);
+      if (record) {
+        const result = await window.dataSdk.delete(record);
+        if (result.isOk) showAdminNotif('✓ Data dihapus.');
+        else showAdminNotif('✗ Gagal menghapus.', true);
+      }
+    }
+
+    // Data SDK init
+    const dataHandler = {
+      onDataChanged(data) {
+        allData = data;
+        renderAdmin();
+      }
+    };
+
+    // Element SDK init
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        currentConfig = config;
+        const title = config.main_title || defaultConfig.main_title;
+        const el = document.getElementById('landing-title');
+        if (el) el.textContent = title;
+
+        // Font
+        const font = config.font_family || defaultConfig.font_family;
+        document.body.style.fontFamily = `${font}, Outfit, sans-serif`;
+
+        // Font size
+        const size = config.font_size || defaultConfig.font_size;
+        document.body.style.fontSize = size + 'px';
+
+        // Colors
+        const bg = config.background_color || defaultConfig.background_color;
+        const surface = config.surface_color || defaultConfig.surface_color;
+        const text = config.text_color || defaultConfig.text_color;
+        const accent = config.accent_color || defaultConfig.accent_color;
+
+        document.body.style.background = `linear-gradient(135deg, ${bg} 0%, ${surface} 40%, ${accent} 70%, ${bg} 100%)`;
+        document.body.style.color = text;
+      },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.accent_color || defaultConfig.accent_color, set: (v) => { config.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); } },
+          { get: () => config.secondary_color || defaultConfig.secondary_color, set: (v) => { config.secondary_color = v; window.elementSdk.setConfig({ secondary_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["main_title", config.main_title || defaultConfig.main_title],
+        ["school_name", config.school_name || defaultConfig.school_name]
+      ])
+    });
+
+    window.dataSdk.init(dataHandler);
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f5041baa02db59c',t:'MTc3NzY1MzkyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
